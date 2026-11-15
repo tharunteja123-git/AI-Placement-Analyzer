@@ -64,26 +64,34 @@ export default function Home() {
         <Link href="/" className="font-display text-sm font-bold tracking-wide text-ink">
           ROLE / READY
         </Link>
-        <div
-          className="flex items-center gap-2 text-sm text-slate"
-          role="status"
-          aria-live="polite"
-        >
-          <Activity size={16} aria-hidden />
-          <span
-            className={`h-2 w-2 rounded-full ${
-              apiStatus === "connected"
-                ? "bg-emerald-600"
-                : apiStatus === "offline"
-                  ? "bg-rose-600"
-                  : "bg-amber-500"
-            }`}
-          />
-          {apiStatus === "checking"
-            ? "Checking API"
-            : apiStatus === "connected"
-              ? "API connected"
-              : "API unavailable"}
+        <div className="flex items-center gap-5">
+          <div
+            className="hidden items-center gap-2 text-sm text-slate sm:flex"
+            role="status"
+            aria-live="polite"
+          >
+            <Activity size={16} aria-hidden />
+            <span
+              className={`h-2 w-2 rounded-full ${
+                apiStatus === "connected"
+                  ? "bg-emerald-600"
+                  : apiStatus === "offline"
+                    ? "bg-rose-600"
+                    : "bg-amber-500"
+              }`}
+            />
+            {apiStatus === "checking"
+              ? "Checking API"
+              : apiStatus === "connected"
+                ? "API connected"
+                : "API unavailable"}
+          </div>
+          <Link
+            href="/signup"
+            className="rounded-full bg-ultramarine px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-ultramarine-dark"
+          >
+            Create account
+          </Link>
         </div>
       </header>
 
