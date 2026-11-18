@@ -197,7 +197,7 @@ export default function SignupPage() {
             </form>
 
             <p className="bottomNote">
-              Your next opportunity is worth preparing for.
+              Already have an account? <Link href="/login">Sign in</Link>
             </p>
           </div>
         </section>

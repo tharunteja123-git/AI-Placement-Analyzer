@@ -1,0 +1,34 @@
+.login-layout {
+  min-height: 610px;
+}
+
+.login-form {
+  gap: 18px;
+}
+
+.rememberRow {
+  align-items: center;
+  color: var(--signup-muted);
+  display: flex;
+  font-size: 11px;
+  gap: 9px;
+  margin: -2px 0 0;
+}
+
+.rememberRow input {
+  accent-color: var(--signup-green);
+  height: 14px;
+  margin: 0;
+  width: 14px;
+}
+
+.bottomNote a {
+  color: var(--signup-green-dark);
+  font-weight: 650;
+  text-decoration-color: rgba(16, 88, 78, 0.35);
+  text-underline-offset: 2px;
+}
+
+.bottomNote a:hover {
+  color: var(--signup-green);
+}
